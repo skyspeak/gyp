@@ -39,3 +39,9 @@ td.r,th.r{text-align:right;white-space:nowrap}
 .act li i{font-style:normal;font-weight:600;color:var(--accent);font-size:10px;padding-top:1px}
 .gate{margin-top:5px;padding:5px 8px;background:#f6f1e7;border-left:3px solid var(--accent);font-size:10.5px}
 .ctx{font-size:10px;color:#4f5559;margin-top:6px}
+.page+.page{margin-top:24px}
+@media print{.page+.page{break-before:page;margin-top:0}}
+.ptag{font-size:10px;color:#62686c;font-style:italic;border-bottom:1px solid #1f2224;padding-bottom:6px;margin-bottom:10px;display:flex;justify-content:space-between}
+.ptag b{font-family:var(--display,Georgia),serif;font-style:normal;font-weight:400;font-size:18px;color:#1f2224}
+.script{margin:4px 0;padding:5px 8px;border:1px dashed #cfc6b4;font-style:italic;font-size:10.5px}
+.steps{margin:0;padding-left:16px}
