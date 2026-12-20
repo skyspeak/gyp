@@ -33,3 +33,9 @@ td.r,th.r{text-align:right;white-space:nowrap}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
 .two b{color:var(--accent);font-weight:600}
 @media (max-width:820px){.two{grid-template-columns:1fr}}
+/* practical pitch */
+.act{margin:0;padding:0;list-style:none}
+.act li{display:grid;grid-template-columns:52px 1fr;gap:6px;padding:2px 0;border-bottom:1px dotted #d6cfc0}
+.act li i{font-style:normal;font-weight:600;color:var(--accent);font-size:10px;padding-top:1px}
+.gate{margin-top:5px;padding:5px 8px;background:#f6f1e7;border-left:3px solid var(--accent);font-size:10.5px}
+.ctx{font-size:10px;color:#4f5559;margin-top:6px}
