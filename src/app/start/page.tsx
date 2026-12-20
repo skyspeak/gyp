@@ -81,6 +81,14 @@ export default async function StartPage({
         Three questions, pre-filled with the most common answers. Change anything that&apos;s
         wrong. No account, nothing saved.
       </p>
+      {/* Sister project. For visitors not yet sure a gap year is the move at all. */}
+      <a
+        href="https://1000-lives.vercel.app/?ref=gyp-start"
+        className="mt-3 inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
+      >
+        Not sure a gap year is the move? Simulate 1,000 versions of your next five years first
+        <ArrowUpRight className="size-3.5" />
+      </a>
 
       {/* GET form so the result is a shareable URL and needs no client state. */}
       <form method="get" action="/start" className="mt-6 grid gap-4 sm:grid-cols-3">

@@ -66,6 +66,8 @@ time.
 
 ## Phase 3 — Decision week (the week ED results land, usually mid-December)
 
+Runs alongside the joint holiday push with 1000 Lives, `growth/21-holiday-question.md`.
+
 The single highest-intent week of the year. Three groups start asking at once:
 admitted and not ready, deferred, denied. Full plan in
 `growth/18-december-campaign.md`.
